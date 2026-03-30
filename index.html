@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Álvaro Imports | Especialista em Acessórios & Relógios</title>
+    
+    <!-- Google Fonts: Montserrat -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- AOS para animações de entrada -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #000000;
+            color: #ffffff;
+            scroll-behavior: smooth;
+        }
+
+        .gold-brand { color: #FFD700; }
+        .bg-gold { background-color: #FFD700; }
+        .border-gold { border-color: #FFD700; }
+        
+        .btn-primary {
+            background-color: #FFD700;
+            color: #000000;
+            font-weight: 700;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary:hover {
+            background-color: #e6c200;
+            transform: scale(1.02);
+        }
+
+        .service-card {
+            background: #111111;
+            border: 1px solid #222222;
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover {
+            border-color: #FFD700;
+            background: #161616;
+        }
+
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="antialiased text-gray-200">
+
+    <!-- Navegação -->
+    <nav class="fixed w-full z-50 bg-black/90 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+            <div class="text-xl font-bold tracking-tighter">
+                <span class="gold-brand">ÁLVARO</span> IMPORTS
+            </div>
+            <div class="hidden md:flex gap-8 text-xs font-semibold uppercase tracking-wider">
+                <a href="#servicos" class="hover:text-yellow-400 transition-colors">Serviços</a>
+                <a href="#trabalhos" class="hover:text-yellow-400 transition-colors">Trabalhos</a>
+                <a href="#contato" class="hover:text-yellow-400 transition-colors">Contato</a>
+            </div>
+            <a href="https://www.instagram.com/alvaro.imports/" target="_blank" class="bg-white/10 hover:bg-white/20 px-4 py-2 rounded-lg text-[10px] font-bold uppercase transition-all flex items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16">
+                    <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.999 0zm0 1.441c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.282.11-.705.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.988 1.328a3.931 3.931 0 1 0 0 7.862 3.931 3.931 0 0 0 0-7.862zm0 1.441a2.49 2.49 0 1 1 0 4.98 2.49 2.49 0 0 1 0-4.98z"/>
+                </svg>
+                Instagram
+            </a>
+        </div>
+    </nav>
+
+    <!-- Seção Hero -->
+    <section class="relative min-h-screen flex items-center pt-16 px-6">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div data-aos="fade-right">
+                <div class="inline-block px-3 py-1 bg-yellow-500/10 border border-yellow-500/20 rounded text-[10px] font-bold text-yellow-500 uppercase mb-6">
+                    Qualidade e o melhor preço 👊
+                </div>
+                <h1 class="text-4xl md:text-6xl font-extrabold mb-6 leading-tight text-white">
+                    Proteção e Estilo para seu <span class="gold-brand">iPhone.</span>
+                </h1>
+                <p class="text-gray-400 text-lg mb-10 leading-relaxed max-w-lg">
+                    Especialista em películas de alta resistência, manutenção técnica de relógios e os melhores acessórios Apple do mercado.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <button onclick="openWhatsApp('Olá Álvaro! Vi seu site e gostaria de solicitar um orçamento.')" class="btn-primary px-8 py-4 rounded-xl flex items-center justify-center gap-2 shadow-lg shadow-yellow-500/10">
+                        Ver Preços no WhatsApp
+                    </button>
+                    <a href="#servicos" class="px-8 py-4 rounded-xl border border-white/20 font-bold hover:bg-white/5 transition-all text-center">
+                        Nossos Serviços
+                    </a>
+                </div>
+            </div>
+            <div class="relative flex justify-center" data-aos="fade-left">
+                <div class="relative z-10 w-full max-w-sm">
+                    <div class="absolute -inset-4 bg-yellow-500/20 blur-3xl rounded-full"></div>
+                    <!-- Imagem Ilustrativa de Acessórios -->
+                    <img src="https://images.unsplash.com/photo-1616348436168-de43ad0db179?auto=format&fit=crop&q=80&w=600" alt="Acessórios iPhone" class="relative rounded-3xl shadow-2xl border border-white/10">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefícios Rápidos -->
+    <section class="py-12 bg-zinc-900/50 border-y border-white/5">
+        <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="flex items-center gap-4" data-aos="zoom-in">
+                <div class="p-3 bg-yellow-500/10 rounded-full">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 gold-brand" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                    </svg>
+                </div>
+                <div>
+                    <h4 class="font-bold text-sm text-white">Aplicação Perfeita</h4>
+                    <p class="text-xs text-gray-500">Sem bolhas e com ajuste preciso.</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-4" data-aos="zoom-in" data-aos-delay="100">
+                <div class="p-3 bg-yellow-500/10 rounded-full">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 gold-brand" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h10a2 2 0 012 2v1a2 2 0 01-2 2H3a2 2 0 01-2-2v-1a2 2 0 012-2z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 10V9a3 3 0 016 0v1" />
+                    </svg>
+                </div>
+                <div>
+                    <h4 class="font-bold text-sm text-white">Pagamento Facilitado</h4>
+                    <p class="text-xs text-gray-500">Aceitamos Cartões, Pix e 💵.</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-4" data-aos="zoom-in" data-aos-delay="200">
+                <div class="p-3 bg-yellow-500/10 rounded-full">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 gold-brand" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+                    </svg>
+                </div>
+                <div>
+                    <h4 class="font-bold text-sm text-white">Acessórios de Elite</h4>
+                    <p class="text-xs text-gray-500">Qualidade superior para seu Apple.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços -->
+    <section id="servicos" class="py-24 px-6 bg-black">
+        <div class="max-w-6xl mx-auto">
+            <div class="mb-16">
+                <h2 class="text-3xl font-bold mb-2 text-white">O que fazemos por você</h2>
+                <div class="w-16 h-1 bg-yellow-500 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Películas -->
+                <div class="service-card p-8 rounded-3xl" data-aos="fade-up">
+                    <h3 class="font-bold text-xl mb-3 text-white">Cases & Películas</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-6">Trabalhamos com as melhores películas do mercado para iPhone: cerâmica, 3D, privacidade e fibra de carbono.</p>
+                    <ul class="text-[10px] space-y-2 text-gray-400 font-bold uppercase tracking-wider">
+                        <li class="flex items-center gap-2"><span class="gold-brand">●</span> Película Privacidade</li>
+                        <li class="flex items-center gap-2"><span class="gold-brand">●</span> Proteção de Lente</li>
+                        <li class="gold-brand">●</span> Cases p/ iPhone</li>
+                    </ul>
+                </div>
+
+                <!-- Relógios -->
+                <div class="service-card p-8 rounded-3xl" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="font-bold text-xl mb-3 text-white">Smart Watch & Relógios</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-6">Manutenção técnica e higienização profunda para Apple Watch e relógios convencionais.</p>
+                    <ul class="text-[10px] space-y-2 text-gray-400 font-bold uppercase tracking-wider">
+                        <li class="flex items-center gap-2"><span class="gold-brand">●</span> Smart Watches</li>
+                        <li class="flex items-center gap-2"><span class="gold-brand">●</span> Manutenção de Relógios</li>
+                        <li class="flex items-center gap-2"><span class="gold-brand">●</span> Higienização de Conectores</li>
+                    </ul>
+                </div>
+
+                <!-- Acessórios -->
+                <div class="service-card p-8 rounded-3xl" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="font-bold text-xl mb-3 text-white">Fones & Áudio</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-6">Carregadores de 20W, cabos originais e fones de alta fidelidade para completar seu setup.</p>
+                    <ul class="text-[10px] space-y-2 text-gray-400 font-bold uppercase tracking-wider">
+                        <li class="flex items-center gap-2"><span class="gold-brand">●</span> Fones Bluetooth</li>
+                        <li class="flex items-center gap-2"><span class="gold-brand">●</span> Carregadores Rápidos</li>
+                        <li class="flex items-center gap-2"><span class="gold-brand">●</span> Cabos Premium</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeria de Trabalhos -->
+    <section id="trabalhos" class="py-24 px-6 bg-zinc-950">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+                <div>
+                    <h2 class="text-3xl font-bold mb-2 text-white">Trabalhos Realizados</h2>
+                    <p class="text-gray-500 text-sm">Confira a qualidade do acabamento impecável.</p>
+                </div>
+                <a href="https://www.instagram.com/alvaro.imports/" target="_blank" class="text-yellow-500 font-bold text-sm border-b border-yellow-500/30 hover:border-yellow-500 transition-all pb-1">
+                    Ver mais no Instagram @alvaro.imports
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+                <div class="group rounded-2xl overflow-hidden bg-zinc-900 border border-white/5" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1592890288564-76628a30a657?auto=format&fit=crop&q=80&w=500" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500" alt="Película Aplicada">
+                    <div class="p-6">
+                        <h4 class="font-bold text-white">Película Privacidade 9D</h4>
+                        <p class="text-xs text-gray-500 mt-2">Instalação limpa e centralizada no iPhone.</p>
+                    </div>
+                </div>
+                <div class="group rounded-2xl overflow-hidden bg-zinc-900 border border-white/5" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&q=80&w=500" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500" alt="Relógio Higienizado">
+                    <div class="p-6">
+                        <h4 class="font-bold text-white">Higienização de Relógio</h4>
+                        <p class="text-xs text-gray-500 mt-2">Brilho e higiene recuperados com sucesso.</p>
+                    </div>
+                </div>
+                <div class="group rounded-2xl overflow-hidden bg-zinc-900 border border-white/5" data-aos="fade-up" data-aos-delay="200">
+                    <!-- Imagem Substituída por link funcional -->
+                    <img src="https://images.unsplash.com/photo-1512499617640-c74ae3a79d37?auto=format&fit=crop&q=80&w=500" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500" alt="Combo de Proteção">
+                    <div class="p-6">
+                        <h4 class="font-bold text-white">Combo de Proteção</h4>
+                        <p class="text-xs text-gray-500 mt-2">Case Premium + Película de Cerâmica.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chamada para Ação -->
+    <section id="contato" class="py-24 px-6 text-center bg-black border-t border-white/5">
+        <div class="max-w-2xl mx-auto">
+            <h2 class="text-3xl md:text-5xl font-extrabold mb-8 text-white">Fale agora com o <span class="gold-brand">Álvaro</span></h2>
+            <p class="text-gray-400 mb-12 font-medium">Esclareça suas dúvidas sobre modelos, cores e valores de acessórios diretamente pelo WhatsApp.</p>
+            <button onclick="openWhatsApp('Olá Álvaro! Quero saber os preços das películas e fones.')" class="btn-primary px-10 py-5 rounded-2xl text-xl flex items-center justify-center gap-3 mx-auto w-full md:w-auto shadow-xl shadow-yellow-500/10">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 16 16">
+                    <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93a7.898 7.898 0 0 0-2.327-5.594l.004-.005zm-3.01 8.852c-.2.206-.45.306-.71.306-.26 0-.51-.1-.71-.306l-2.14-2.14a1 1 0 0 1 0-1.42l2.14-2.14c.2-.206.45-.306.71-.306.26 0-.51.1.71.306.4.4.4 1.02 0 1.42l-1.43 1.43 1.43 1.43c.4.4.4 1.02 0 1.42z"/>
+                </svg>
+                CHAMAR NO WHATSAPP
+            </button>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="py-16 bg-black border-t border-white/5 text-center">
+        <div class="text-2xl font-bold mb-8 text-white">ÁLVARO <span class="gold-brand">IMPORTS</span></div>
+        <div class="flex justify-center gap-8 text-xs text-gray-500 mb-12">
+            <a href="https://www.instagram.com/alvaro.imports/" target="_blank" class="hover:text-yellow-500 transition-colors">Instagram</a>
+            <a href="javascript:void(0)" class="hover:text-white transition-colors opacity-30 cursor-not-allowed">Facebook</a>
+        </div>
+        
+        <!-- Assinatura Eleva Digital -->
+        <div class="border-t border-white/5 pt-8">
+            <p class="text-[10px] text-gray-600 uppercase tracking-[0.2em] mb-2">© 2026 Álvaro Imports</p>
+            <a href="https://elevadigital.site" target="_blank" class="text-[11px] font-semibold text-gray-500 hover:text-yellow-500 transition-colors flex items-center justify-center gap-1">
+                Desenvolvido por <span class="gold-brand font-bold">Eleva Digital</span>
+            </a>
+        </div>
+    </footer>
+
+    <script>
+        // Inicializar animações AOS
+        AOS.init({
+            duration: 800,
+            once: true,
+            easing: 'ease-out'
+        });
+
+        // Configuração do WhatsApp
+        const WHATSAPP_NUMBER = "5511963033772";
+
+        /**
+         * Abre o WhatsApp com uma mensagem personalizada
+         * @param {string} msg - Texto da mensagem
+         */
+        function openWhatsApp(msg) {
+            const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+            window.open(url, '_blank');
+        }
+    </script>
+</body>
+</html>
